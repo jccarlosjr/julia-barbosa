@@ -10,7 +10,7 @@ export default function Cases() {
       tag: "Branding & Posicionamento",
       title: "Nômade Café",
       subtitle: "Rebranding e diferenciação em mercado saturado",
-      image: "/nomade-cafe.png",
+      image: "/julia-barbosa/nomade-cafe.png",
       problem: "Cafeteria com marca genérica e sem diferenciação em meio a concorrentes multinacionais, resultando em baixo tráfego espontâneo.",
       strategy: "Criação de um posicionamento focado em nômades digitais, redesign completo da identidade visual, desenvolvimento de narrativa de origem e enxoval conceitual de embalagens.",
       results: [
@@ -24,7 +24,7 @@ export default function Cases() {
       tag: "Growth Marketing",
       title: "Vértice SaaS",
       subtitle: "Escalando funil B2B e reduzindo custo de aquisição",
-      image: "/vertice-saas.png",
+      image: "/julia-barbosa/vertice-saas.png",
       problem: "Custo de Aquisição de Clientes (CAC) extremamente elevado e funil de conversão de Leads Qualificados (MQLs) quebrado.",
       strategy: "Reestruturação completa do funil de vendas, implementação de testes A/B estruturados em landing pages, automação de nutrição de leads e otimização de tráfego pago.",
       results: [
@@ -38,7 +38,7 @@ export default function Cases() {
       tag: "Social Media & Comunidade",
       title: "Bloom Cosméticos",
       subtitle: "Construindo uma comunidade engajada e orgânica",
-      image: "/bloom-cosmeticos.png",
+      image: "/julia-barbosa/bloom-cosmeticos.png",
       problem: "Presença digital fragmentada nas redes sociais com taxas de engajamento abaixo de 1% e baixa fidelização de marca.",
       strategy: "Desenho de calendário editorial baseado em conteúdo nativo e UGC, parcerias ativas com micro-influenciadores e rituais semanais de interação com a comunidade.",
       results: [

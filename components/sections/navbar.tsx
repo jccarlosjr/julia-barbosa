@@ -40,12 +40,11 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="font-serif text-2xl font-semibold text-white tracking-tight flex items-center gap-2 group">
             <Image 
-              src="/logo.png" 
+              src="/julia-barbosa/logo.png" 
               alt="Logo Julia Barbosa" 
               width={40} 
               height={42} 
-              className="object-contain transition-transform duration-300 group-hover:rotate-12"
-              style={{ width: "auto", height: "auto" }}
+              className="w-[40px] h-[42px] object-contain transition-transform duration-300 group-hover:rotate-12"
               priority
             />
             <span className="sm:inline-block font-sans text-sm font-semibold tracking-widest text-rose-dust uppercase">
@@ -102,12 +101,11 @@ export default function Navbar() {
             <div className="flex items-center justify-between">
               <Link href="/" className="flex items-center gap-2 group">
                 <Image 
-                  src="/logo.png" 
+                  src="/julia-barbosa/logo.png" 
                   alt="Logo Julia Barbosa" 
                   width={32} 
                   height={34} 
-                  className="object-contain"
-                  style={{ width: "auto", height: "auto" }}
+                  className="w-[32px] h-[34px] object-contain"
                   priority
                 />
                 <span className="font-sans text-sm font-semibold tracking-widest text-rose-dust uppercase">

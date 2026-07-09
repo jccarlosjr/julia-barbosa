@@ -10,12 +10,11 @@ export default function Footer() {
         {/* Left Side: Brand name */}
         <div className="flex items-center gap-3">
           <Image 
-            src="/logo.png" 
+            src="/julia-barbosa/logo.png" 
             alt="Logo Julia Barbosa" 
             width={32} 
             height={34} 
-            className="object-contain"
-            style={{ width: "auto", height: "auto" }}
+            className="w-[32px] h-[34px] object-contain"
           />
           <span className="font-serif text-lg font-bold text-white">Julia Barbosa</span>
         </div>
