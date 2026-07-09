@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   output: "export",
-  basePath: "/portfolio-julia-dias",
+  basePath: "/julia-barbosa",
   images: {
     unoptimized: true,
   },
