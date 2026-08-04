@@ -108,7 +108,7 @@ export default function Contact() {
             <div className="space-y-4">
               <div className="flex items-center gap-3 text-sm text-dark-brown/70 pt-2">
                 <Mail className="w-4 h-4 text-terracotta" />
-                <span>contato@juliadias.com.br</span>
+                <span>diasjuliabarbosa@gmail.com</span>
               </div>
             </div>
 
