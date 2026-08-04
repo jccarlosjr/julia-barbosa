@@ -1,45 +1,48 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Palette, Target, Share2, Video, ChevronRight } from "lucide-react";
+import { Building2, Target, Ad, Video, ChevronRight } from "lucide-react";
 
 export default function Specialties() {
   const specialties = [
     {
-      icon: Palette,
-      title: "Branding & Identidade",
-      description: "Construo bases sólidas para a sua marca ser lembrada e desejada.",
+      icon: Building2,
+      title: "Sales Enablement",
+      description: "Estruturo a comunicação que apoia a venda e fortalece a clareza do processo comercial, criando materiais que ajudam a equipe a abordar, conduzir e converter com mais segurança.",
       features: [
-        "Posicionamento de marca único",
-        "Design de identidade visual & Monogramas",
-        "Tom de voz e manual de comunicação",
-        "Diferenciação competitiva de mercado"
+        "Playbooks comerciais",
+        "Roteiros de abordagem",
+        "Comparativos",
+        "Materiais de suporte para vendas",
+        "Organização de jornadas de relacionamento"
       ],
       color: "bg-rose-dust/35",
       accent: "text-terracotta"
     },
     {
       icon: Target,
-      title: "Tráfego Pago",
-      description: "Atraio a atenção do seu cliente ideal e direciono para o seu canal de vendas.",
+      title: "Inbound Marketing",
+      description: "Desenvolvo estratégias de atração e nutrição que fazem sentido para a essência da marca e para o momento do público, conectando conteúdo, relacionamento e posicionamento.",
       features: [
-        "Gestão e anúncios (Meta Ads, Google Ads, TikTok Ads)",
-        "Segmentação avançada e público-alvo qualificado",
-        "Otimização diária de verba e testes de criativos",
-        "Estruturação de trackeamento e relatórios de ROI"
+        "Planejamento de conteúdo",
+        "Jornadas de nutrição",
+        "Captação de leads",
+        "Estruturação de fluxos",
+        "Comunicação orientada à construção de autoridade"
       ],
       color: "bg-terracotta/10",
       accent: "text-terracotta"
     },
     {
-      icon: Share2,
-      title: "Social Media Strategy",
-      description: "Crio conteúdo nativo que gera conversas e constrói comunidades.",
+      icon: Ad,
+      title: "Tráfego Pago",
+      description: "Trabalho campanhas pagas como parte de uma estratégia maior, para que o investimento não só gere alcance, mas também diálogo, oportunidade e resultado real.",
       features: [
-        "Estratégia de conteúdo e calendários editoriais",
-        "Desenvolvimento de audiência ativa e comunidade",
-        "Parceria estratégica com micro-influenciadores",
-        "Análise de dados de engajamento e métricas de alcance"
+        "Planejamento de campanhas",
+        "Definição de públicos",
+        "Acompanhamento de performance",
+        "Otimização de anúncios",
+        "Alinhamento com objetivos comerciais"
       ],
       color: "bg-rose-dust/35",
       accent: "text-terracotta"
@@ -47,12 +50,13 @@ export default function Specialties() {
     {
       icon: Video,
       title: "Captação & Edição",
-      description: "Produzo material audiovisual profissional adaptado aos formatos digitais.",
+      description: "Produzo materiais audiovisuais que reforçam a presença da marca e ajudam a comunicar valor com mais intenção, estética e consistência.",
       features: [
-        "Gravação de fotos e vídeos em alta resolução",
-        "Edição dinâmica focada em retenção (Reels e TikTok)",
-        "Roteirização conceitual e direção de arte",
-        "Color grading, tratamento e sonorização premium"
+        "Fotos e Vídeos",
+        "Roteirização",
+        "Edição",
+        "Tratamento de imagem",
+        "Adaptação para formatos digitais"
       ],
       color: "bg-terracotta/10",
       accent: "text-terracotta"
@@ -94,7 +98,7 @@ export default function Specialties() {
                   <p className="text-dark-brown/75 text-sm font-light leading-relaxed mb-6">
                     {spec.description}
                   </p>
-                  
+
                   <ul className="space-y-3">
                     {spec.features.map((feature, fIdx) => (
                       <li key={fIdx} className="flex items-center gap-2.5 text-xs text-dark-brown/85">
@@ -104,10 +108,10 @@ export default function Specialties() {
                     ))}
                   </ul>
                 </div>
-                
+
                 <div className="mt-8 pt-6 border-t border-rose-dust/20">
-                  <a 
-                    href="#contact" 
+                  <a
+                    href="#contact"
                     className="inline-flex items-center gap-2 text-xs font-semibold text-terracotta hover:gap-3 transition-all duration-300"
                   >
                     Quero essa estratégia para minha marca

@@ -22,28 +22,26 @@ export default function Navbar() {
   const navLinks = [
     { name: "Sobre", href: "#about" },
     { name: "Especialidades", href: "#specialties" },
-    { name: "Cases", href: "#cases" },
     { name: "Processo", href: "#process" },
     { name: "Contato", href: "#contact" },
   ];
 
   return (
     <>
-      <header 
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-          scrolled 
-            ? "bg-dark-brown/90 backdrop-blur-md border-b border-white/5 py-4" 
+      <header
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled
+            ? "bg-dark-brown/90 backdrop-blur-md border-b border-white/5 py-4"
             : "bg-transparent py-6"
-        }`}
+          }`}
       >
         <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="font-serif text-2xl font-semibold text-white tracking-tight flex items-center gap-2 group">
-            <Image 
-              src="/julia-barbosa/logo.png" 
-              alt="Logo Julia Barbosa" 
-              width={40} 
-              height={42} 
+            <Image
+              src="/julia-barbosa/logo.png"
+              alt="Logo Julia Barbosa"
+              width={40}
+              height={42}
               className="w-[40px] h-[42px] object-contain transition-transform duration-300 group-hover:rotate-12"
               priority
             />
@@ -55,8 +53,8 @@ export default function Navbar() {
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
-              <Link 
-                key={link.name} 
+              <Link
+                key={link.name}
                 href={link.href}
                 className="text-sm font-medium text-rose-dust/80 hover:text-white transition-colors duration-200"
               >
@@ -68,8 +66,8 @@ export default function Navbar() {
           {/* Desktop CTA */}
           <div className="hidden md:block">
             <Magnetic>
-              <Link 
-                href="#contact" 
+              <Link
+                href="#contact"
                 className="px-5 py-2.5 bg-terracotta hover:bg-terracotta/90 text-white rounded-full text-sm font-medium transition-all duration-200 hover:scale-[1.02] active:scale-95 cursor-pointer block"
               >
                 Falar Comigo
@@ -78,7 +76,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Menu Button */}
-          <button 
+          <button
             onClick={() => setMobileMenuOpen(true)}
             className="md:hidden p-2 text-rose-dust hover:text-white transition-colors"
             aria-label="Open menu"
@@ -91,7 +89,7 @@ export default function Navbar() {
       {/* Mobile Menu Overlay */}
       <AnimatePresence>
         {mobileMenuOpen && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
@@ -100,11 +98,11 @@ export default function Navbar() {
           >
             <div className="flex items-center justify-between">
               <Link href="/" className="flex items-center gap-2 group">
-                <Image 
-                  src="/julia-barbosa/logo.png" 
-                  alt="Logo Julia Barbosa" 
-                  width={32} 
-                  height={34} 
+                <Image
+                  src="/julia-barbosa/logo.png"
+                  alt="Logo Julia Barbosa"
+                  width={32}
+                  height={34}
                   className="w-[32px] h-[34px] object-contain"
                   priority
                 />
@@ -112,7 +110,7 @@ export default function Navbar() {
                   Julia Barbosa
                 </span>
               </Link>
-              <button 
+              <button
                 onClick={() => setMobileMenuOpen(false)}
                 className="p-2 text-rose-dust hover:text-white"
                 aria-label="Close menu"
@@ -123,8 +121,8 @@ export default function Navbar() {
 
             <nav className="flex flex-col items-center justify-center space-y-8 my-auto">
               {navLinks.map((link) => (
-                <Link 
-                  key={link.name} 
+                <Link
+                  key={link.name}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
                   className="text-2xl font-serif text-rose-dust hover:text-white transition-colors"
@@ -132,8 +130,8 @@ export default function Navbar() {
                   {link.name}
                 </Link>
               ))}
-              <Link 
-                href="#contact" 
+              <Link
+                href="#contact"
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full max-w-xs text-center px-6 py-4 bg-terracotta text-white rounded-full font-medium text-lg mt-4"
               >

@@ -17,11 +17,8 @@ export default function Home() {
       <Navbar />
       <main className="flex-grow">
         <Hero />
-        <Metrics />
         <About />
         <Specialties />
-        <Cases />
-        <Testimonials />
         <Process />
         <Contact />
       </main>

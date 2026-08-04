@@ -7,25 +7,34 @@ import { Briefcase, Calendar, GraduationCap } from "lucide-react";
 export default function About() {
   const timelineData = [
     {
-      year: "2024 - Presente",
-      title: "Consultora Independente de Branding & Growth",
-      company: "Projetos Globais",
+      year: "Atual",
+      title: "Consultora Independente de Marketing",
       icon: Briefcase,
-      description: "Ajudando startups e marcas de alto padrão a encontrarem seu tom e escalarem canais de aquisição de forma sustentável."
+      description: "Depois de acumular experiência em diferentes nichos ao longo dos últimos anos, escolhi trilhar um novo caminho, mais autoral, estratégico e conectado com a essência de cada marca."
     },
     {
-      year: "2022 - 2024",
-      title: "Head of Growth & Social Media",
-      company: "Scale Agência de Performance",
+      year: "2025 - 2026",
+      title: "Head de Marketing",
       icon: Briefcase,
-      description: "Liderança de equipe criativa e de performance, responsável pela otimização de funis e estratégias orgânicas de conteúdo viral."
+      description: "Responsável pela gestão de contas, condução de diagnósticos estratégicos, definição de planos de marketing e comunicação e liderança de execuções com foco em performance."
     },
     {
-      year: "2020 - 2022",
-      title: "Especialista em Estratégia de Branding",
-      company: "Vanguard Studio",
+      year: "2025",
+      title: "Consultora de Marketing",
       icon: Briefcase,
-      description: "Desenvolvimento de posicionamento estratégico de marca, tom de voz, design conceitual e manual de marca para mais de 25 clientes."
+      description: "Atuação voltada para o crescimento da marca e o fortalecimento da operação comercial, com análise de mercado, estudo da concorrência, definição de posicionamento e desenvolvimento de estratégias de comunicação orientadas a resultados."
+    },
+    {
+      year: "2023 - 2025",
+      title: "Marketing e Vendas",
+      icon: Briefcase,
+      description: "Atuação no desenvolvimento de estratégias de marketing, acompanhamento de pós-venda e apoio a campanhas voltadas para geração de demanda."
+    },
+    {
+      year: "2021 - 2023",
+      title: "Social Media",
+      icon: Briefcase,
+      description: "Criação e gestão de conteúdos para redes sociais, apoio à comunicação digital e desenvolvimento de materiais voltados para presença online."
     }
   ];
 
@@ -33,14 +42,14 @@ export default function About() {
     <section id="about" className="py-24 bg-white relative overflow-hidden">
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
-          
+
           {/* Left: Beautiful Frame with Image */}
           <div className="lg:col-span-5 relative flex justify-center">
             <div className="relative w-80 h-[420px] sm:w-[350px] sm:h-[460px]">
               {/* Background solid decoration */}
               <div className="absolute -inset-4 bg-rose-dust/70 rounded-2xl -rotate-3" />
               <div className="absolute -inset-4 border-2 border-dashed border-terracotta/40 rounded-2xl rotate-2" />
-              
+
               {/* Image Container */}
               <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                 <Image
@@ -60,13 +69,23 @@ export default function About() {
             <div>
               <span className="text-sm font-semibold tracking-wider text-terracotta uppercase block mb-2">Sobre Mim</span>
               <h2 className="text-3xl sm:text-4xl font-serif text-dark-brown leading-tight">
-                Eu ajudo marcas a ocuparem o espaço que merecem no mercado.
+                Eu ajudo marcas a saírem do genérico e construírem uma presença digital com intenção.
               </h2>
             </div>
 
             <p className="text-dark-brown/80 font-light leading-relaxed text-base">
-              Com mais de 6 anos de experiência atuando na intersecção entre o <strong>design de marca (Branding)</strong>, a <strong>performance (Growth Marketing)</strong> e a <strong>relevância social (Social Media)</strong>, eu crio conexões genuínas que se convertem em receita. Acredito que a identidade visual atrai, a estratégia de growth escala e as redes sociais engajam a longo prazo.
+              Sou estrategista digital e atuo na interseção entre conteúdo, posicionamento e
+              comunicação. Meu trabalho começa antes da execução: eu questiono, investigo e busco
+              entender a essência de cada negócio para transformar ideias soltas em direcionamento
+              claro, presença autêntica e comunicação que faça sentido para a marca e para o público.
             </p>
+            <p className="text-dark-brown/80 font-light leading-relaxed text-base">
+              Acredito que conteúdo não deve existir apenas para preencher calendário. Ele precisa
+              traduzir identidade, fortalecer percepção e criar conexão real. Por isso, uno olhar
+              estratégico, repertório humano e sensibilidade criativa para construir marcas mais claras,
+              coerentes e relevantes no digital.
+            </p>
+
 
             {/* Timeline */}
             <div className="space-y-6 pt-4">
@@ -84,7 +103,6 @@ export default function About() {
                         </span>
                         <span className="text-sm font-bold text-dark-brown">{item.title}</span>
                       </div>
-                      <span className="text-xs text-dark-brown/60 block mt-0.5">{item.company}</span>
                       <p className="text-xs text-dark-brown/70 mt-1 font-light leading-relaxed">
                         {item.description}
                       </p>
