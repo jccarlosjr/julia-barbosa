@@ -143,7 +143,7 @@ export default function Contact() {
                   </svg>
                 </a>
                 <a
-                  href="https://wa.me/5547997176303"
+                  href="https://wa.me/557998950468"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 bg-rose-dust/35 hover:bg-rose-dust/60 text-terracotta rounded-full transition-colors flex items-center justify-center"
