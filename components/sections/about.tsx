@@ -53,7 +53,7 @@ export default function About() {
               {/* Image Container */}
               <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                 <Image
-                  src="/julia-barbosa/julia-barbosa-portrait-v2.png"
+                  src="/julia-barbosa-portrait-v2.png"
                   alt="Julia Barbosa - Especialista em Branding e Growth"
                   fill
                   className="object-cover transition-transform duration-700 hover:scale-105"

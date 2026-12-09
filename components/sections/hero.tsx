@@ -80,7 +80,7 @@ export default function Hero() {
             <div className="relative w-56 h-56 sm:w-72 sm:h-72 bg-gradient-to-tr from-dark-brown to-terracotta rounded-full flex items-center justify-center shadow-2xl border border-white/10 overflow-hidden group">
               <div className="absolute inset-0" />
               <Image
-                src="/julia-barbosa/logo-light.png"
+                src="/logo-light.png"
                 alt="Logo Julia Barbosa"
                 width={150}
                 height={158}

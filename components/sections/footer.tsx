@@ -10,7 +10,7 @@ export default function Footer() {
         {/* Left Side: Brand name */}
         <div className="flex items-center gap-3">
           <Image 
-            src="/julia-barbosa/logo.png" 
+            src="/logo.png" 
             alt="Logo Julia Barbosa" 
             width={32} 
             height={34} 

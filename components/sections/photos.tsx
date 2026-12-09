@@ -6,16 +6,16 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 
 const photos = [
-  { id: 1, src: "/julia-barbosa/fotos/1.jpeg", alt: "Galeria Julia Barbosa 1" },
-  { id: 2, src: "/julia-barbosa/fotos/2.jpeg", alt: "Galeria Julia Barbosa 2" },
-  { id: 3, src: "/julia-barbosa/fotos/3.jpeg", alt: "Galeria Julia Barbosa 3" },
-  { id: 4, src: "/julia-barbosa/fotos/4.jpeg", alt: "Galeria Julia Barbosa 4" },
-  { id: 5, src: "/julia-barbosa/fotos/5.jpeg", alt: "Galeria Julia Barbosa 5" },
-  { id: 6, src: "/julia-barbosa/fotos/6.jpeg", alt: "Galeria Julia Barbosa 6" },
-  { id: 7, src: "/julia-barbosa/fotos/7.jpeg", alt: "Galeria Julia Barbosa 7" },
-  { id: 8, src: "/julia-barbosa/fotos/8.jpeg", alt: "Galeria Julia Barbosa 8" },
-  { id: 9, src: "/julia-barbosa/fotos/9.jpeg", alt: "Galeria Julia Barbosa 9" },
-  { id: 10, src: "/julia-barbosa/fotos/10.jpeg", alt: "Galeria Julia Barbosa 10" },
+  { id: 1, src: "/fotos/1.jpeg", alt: "Galeria Julia Barbosa 1" },
+  { id: 2, src: "/fotos/2.jpeg", alt: "Galeria Julia Barbosa 2" },
+  { id: 3, src: "/fotos/3.jpeg", alt: "Galeria Julia Barbosa 3" },
+  { id: 4, src: "/fotos/4.jpeg", alt: "Galeria Julia Barbosa 4" },
+  { id: 5, src: "/fotos/5.jpeg", alt: "Galeria Julia Barbosa 5" },
+  { id: 6, src: "/fotos/6.jpeg", alt: "Galeria Julia Barbosa 6" },
+  { id: 7, src: "/fotos/7.jpeg", alt: "Galeria Julia Barbosa 7" },
+  { id: 8, src: "/fotos/8.jpeg", alt: "Galeria Julia Barbosa 8" },
+  { id: 9, src: "/fotos/9.jpeg", alt: "Galeria Julia Barbosa 9" },
+  { id: 10, src: "/fotos/10.jpeg", alt: "Galeria Julia Barbosa 10" },
 ];
 
 export default function Photos() {

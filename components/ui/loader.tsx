@@ -40,7 +40,7 @@ export default function Loader() {
                 transition={{ delay: 0.3, duration: 0.5 }}
               >
                 <Image 
-                  src="/julia-barbosa/logo-light.png"
+                  src="/logo-light.png"
                   alt="Logo Julia Barbosa"
                   width={50}
                   height={53}

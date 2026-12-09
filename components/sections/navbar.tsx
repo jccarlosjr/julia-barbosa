@@ -38,7 +38,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="font-serif text-2xl font-semibold text-white tracking-tight flex items-center gap-2 group">
             <Image
-              src="/julia-barbosa/logo.png"
+              src="/logo.png"
               alt="Logo Julia Barbosa"
               width={40}
               height={42}
@@ -99,7 +99,7 @@ export default function Navbar() {
             <div className="flex items-center justify-between">
               <Link href="/" className="flex items-center gap-2 group">
                 <Image
-                  src="/julia-barbosa/logo.png"
+                  src="/logo.png"
                   alt="Logo Julia Barbosa"
                   width={32}
                   height={34}
