@@ -3,8 +3,10 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
-import { Mail, Calendar, Send, Check } from "lucide-react";
+import { Mail, Send, Check } from "lucide-react";
 import { useState } from "react";
+
+const WHATSAPP_NUMBER = "557998950468";
 
 const contactSchema = z.object({
   name: z.string().min(2, { message: "Por favor, informe seu nome." }),
@@ -35,10 +37,23 @@ const formatEmail = (value: string) => {
   return value.toLowerCase().replace(/\s+/g, "");
 };
 
+const buildWhatsAppMessage = (data: ContactFormData) => {
+  const lines = [
+    "Olá, Julia! Vim pelo site e quero falar sobre um projeto.",
+    "",
+    `*Nome:* ${data.name}`,
+    `*E-mail:* ${data.email}`,
+    `*Telefone:* ${data.phone}`,
+    `*Empresa / Site:* ${data.company?.trim() || "Não informada"}`,
+    "",
+    "*Mensagem:*",
+    data.message.trim(),
+  ];
+  return lines.join("\n");
+};
+
 export default function Contact() {
   const [isSubmitted, setIsSubmitted] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   const {
     register,
@@ -52,39 +67,14 @@ export default function Contact() {
   const emailReg = register("email");
   const phoneReg = register("phone");
 
-  const onSubmit = async (data: ContactFormData) => {
-    setLoading(true);
-    setErrorMessage(null);
-    try {
-      const response = await fetch("https://formsubmit.co/ajax/diasjuliabarbosa@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          name: data.name,
-          email: data.email,
-          phone: data.phone,
-          company: data.company || "Não informada",
-          message: data.message,
-          _subject: `Novo contato via Portfólio: ${data.name}`,
-          _captcha: "false",
-        }),
-      });
-
-      if (response.ok) {
-        setIsSubmitted(true);
-        reset();
-      } else {
-        setErrorMessage("Ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente.");
-      }
-    } catch (err) {
-      console.error("Erro ao enviar formulário via FormSubmit:", err);
-      setErrorMessage("Erro de conexão. Por favor, tente novamente mais tarde.");
-    } finally {
-      setLoading(false);
+  const onSubmit = (data: ContactFormData) => {
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildWhatsAppMessage(data))}`;
+    const opened = window.open(url, "_blank", "noopener,noreferrer");
+    if (!opened) {
+      window.location.href = url;
     }
+    setIsSubmitted(true);
+    reset();
   };
 
   return (
@@ -143,7 +133,7 @@ export default function Contact() {
                   </svg>
                 </a>
                 <a
-                  href="https://wa.me/557998950468"
+                  href={`https://wa.me/${WHATSAPP_NUMBER}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 bg-rose-dust/35 hover:bg-rose-dust/60 text-terracotta rounded-full transition-colors flex items-center justify-center"
@@ -168,7 +158,7 @@ export default function Contact() {
                 </div>
                 <h4 className="text-lg font-bold text-dark-brown">Mensagem enviada!</h4>
                 <p className="text-sm text-dark-brown/70">
-                  Obrigado pelo contato. Responderei no e-mail informado em até 24 horas.
+                  O WhatsApp foi aberto com a sua mensagem pronta. É só enviar por lá.
                 </p>
               </div>
             ) : (
@@ -253,26 +243,12 @@ export default function Contact() {
                   {errors.message && <span className="text-xs text-red-500">{errors.message.message}</span>}
                 </div>
 
-                {errorMessage && (
-                  <div className="p-3 text-xs bg-red-50 text-red-600 border border-red-200 rounded-xl">
-                    {errorMessage}
-                  </div>
-                )}
-
-                {/* Submit button */}
                 <button
                   type="submit"
-                  disabled={loading}
-                  className="w-full py-4 bg-dark-brown hover:bg-dark-brown/95 text-white font-medium rounded-xl flex items-center justify-center gap-2 transition-all hover:scale-[1.01] disabled:opacity-70"
+                  className="w-full py-4 bg-dark-brown hover:bg-dark-brown/95 text-white font-medium rounded-xl flex items-center justify-center gap-2 transition-all hover:scale-[1.01]"
                 >
-                  {loading ? (
-                    <span>Enviando...</span>
-                  ) : (
-                    <>
-                      Enviar Mensagem
-                      <Send className="w-4 h-4" />
-                    </>
-                  )}
+                  Enviar no WhatsApp
+                  <Send className="w-4 h-4" />
                 </button>
               </form>
             )}
